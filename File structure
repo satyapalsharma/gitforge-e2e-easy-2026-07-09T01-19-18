@@ -1,0 +1,10 @@
+src/
+  models/
+    todo.ts
+  services/
+    todoService.ts
+  controllers/
+    todoController.ts
+  routes/
+    todoRoutes.ts
+  app.ts
